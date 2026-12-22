@@ -9,10 +9,10 @@
 
 **Des outils libres pour le service public, construits à partir de données publiques.**
 
-Irréductix est un collectif informel qui construit les logiciels dont l'hôpital
-public a besoin, et les publie sous licence libre. Pas d'adhésion, pas de
-cotisation, pas d'offre commerciale. Tout tourne chez vous, sans abonnement ni
-compte chez nous.
+Irréductix est un collectif informel qui construit les logiciels dont le service
+public a besoin, à l'hôpital comme à la mairie, et les publie sous licence
+libre. Pas d'adhésion, pas de cotisation, pas d'offre commerciale. Tout tourne
+chez vous, sans abonnement ni compte chez nous.
 
 ## Les outils
 
@@ -21,6 +21,7 @@ compte chez nous.
 | <img src="ryve.png" alt="" height="60"><br>[**Ryve**](https://github.com/irreductix/Ryve) | Savoir à qui s'adresser pour un accès, un écran ou une panne. L'agent écrit ce qui se passe, la bonne équipe le reçoit avec l'endroit et le poste. Ryve suit aussi la maintenance des équipements, et garde la preuve de ce qui a été fait pour le jour de l'audit. | [Installateur Windows](https://github.com/irreductix/Ryve/releases/latest), [Présentation](https://ryve.irreductix.fr/) |
 | <img src="referentiels-sante.png" alt="" height="60"><br>[**referentiels-sante**](https://github.com/irreductix/referentiels-sante) | Ouvrir FINESS, la CCAM, la CIM-10, la base des médicaments, la NABM, la LPP, les UCD ou les tarifs GHS dans Excel. Conversion en CSV depuis la source officielle, et aussi en JSON pour FINESS, la CIM-10 et les tarifs GHS. | [FINESS en CSV du mois](https://irreductix.fr/telecharger/finess.zip), [Présentation](https://irreductix.fr/outils/referentiels-sante) |
 | <img src="atlas-des-soins.png" alt="" height="60"><br>[**L'atlas des soins**](https://github.com/irreductix/atlas-des-soins) | Trouver un établissement de santé et savoir ce qu'il fait. La carte des 105 000 établissements de France, Hexagone et outre-mer, avec une fiche pour chacun : autorisations, activité, certification, satisfaction des patients. | [Ouvrir l'atlas](https://atlas-des-soins.irreductix.fr) |
+| <img src="komunae.png" alt="" height="60"><br>[**KOMUNÆ**](https://github.com/irreductix/komunae) | Donner un vrai site internet à une petite commune. On écrit son nom : le site se remplit avec les données publiques, puis la mairie le tient à jour sans connaissance technique. Actualités, conseil municipal, salles à louer et dix-huit modules à la carte. | [Essayer avec sa commune](https://komunae.fr/), [Installer](https://komunae.fr/installer) |
 
 ## Contribuer
 
